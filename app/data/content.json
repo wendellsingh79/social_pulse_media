@@ -1,0 +1,353 @@
+
+{
+  "siteConfig": {
+    "siteName": "Social Pulse Media Inc.",
+    "domain": "socialpulsemedia.ca",
+    "tagline": "Done-For-You Social Media Growth for Small Businesses",
+    "description": "Professional social media marketing agency in Ajax, Ontario serving the GTA & Durham region. We help small businesses grow their online presence with proven strategies.",
+    "location": "Ajax, Ontario",
+    "serviceAreas": ["Ajax", "Whitby", "Oshawa", "Pickering", "Toronto", "Durham Region", "GTA"],
+    "phone": "(905) 622-7399",
+    "email": "info@socialpulsemedia.ca",
+    "calendlyUrl": "https://calendly.com/socialpulsemedia/consultation",
+    "socialMedia": {
+      "facebook": "https://facebook.com/socialpulsemedia",
+      "instagram": "https://instagram.com/socialpulsemedia", 
+      "linkedin": "https://linkedin.com/company/socialpulsemedia",
+      "twitter": "https://twitter.com/socialpulsemedia"
+    }
+  },
+  "hero": {
+    "headline": "Turn Your Social Media Into A Lead Machine for Ajax & the GTA",
+    "subheadline": "We manage your social media so you get more leads, stronger brand recognition, and measurable growth.",
+    "primaryCTA": "Book Free Consultation",
+    "secondaryCTA": "Get 7 Post Ideas (Free PDF)",
+    "backgroundImage": "/images/hero-background.jpg",
+    "trustBar": [
+      "15+ Local Businesses Served",
+      "Average 45% Follower Growth",
+      "300-750% Average ROI",
+      "30-Day Money-Back Guarantee"
+    ]
+  },
+  "services": [
+    {
+      "id": "social-media-management",
+      "name": "Social Media Management",
+      "shortDescription": "Complete daily management across all your social platforms",
+      "icon": "Calendar",
+      "image": "https://cdn.abacus.ai/images/ce710e85-02cb-4450-a72d-cbd8a4efc1d0.png",
+      "outcomes": [
+        "Consistent presence that keeps you top-of-mind",
+        "15-45% increase in follower growth", 
+        "25-75% boost in engagement rates",
+        "20-60 qualified leads per month"
+      ],
+      "deliverables": [
+        "Custom content calendar with 30+ posts/month",
+        "Platform-optimized posting schedule",
+        "Community management & responses",
+        "10 branded posts that match your style",
+        "Simple monthly scorecard: reach, clicks, leads"
+      ],
+      "process": [
+        "Audit current social media presence",
+        "Develop custom content strategy",
+        "Create and schedule engaging content", 
+        "Monitor engagement and respond to comments"
+      ],
+      "processLink": "/about#process"
+    },
+    {
+      "id": "content-creation",
+      "name": "Content Creation & Production", 
+      "shortDescription": "Professional visual and video content that converts",
+      "icon": "Video",
+      "image": "https://cdn.abacus.ai/images/56f950ae-184c-4655-94bb-34654fab93c7.png",
+      "outcomes": [
+        "Professional-quality visual content",
+        "50-150% increase in engagement", 
+        "Higher conversion rates on posts",
+        "Consistent brand visual identity"
+      ],
+      "deliverables": [
+        "20+ custom graphics per month",
+        "10+ short-form videos (Instagram Reels, TikTok)",
+        "Branded templates and assets",
+        "Photo editing and enhancement",
+        "Thumbnail optimization for YouTube"
+      ],
+      "process": [
+        "Brand asset audit and style guide creation",
+        "Content ideation and planning sessions",
+        "Professional content creation and editing",
+        "A/B testing for optimal performance"
+      ]
+    },
+    {
+      "id": "strategy-growth",
+      "name": "Strategy & Growth Optimization",
+      "shortDescription": "Data-driven strategies to accelerate your growth",
+      "icon": "TrendingUp",
+      "image": "https://cdn.abacus.ai/images/8783debf-1be6-48b3-abcf-7cbf11d9a855.png", 
+      "outcomes": [
+        "35-150% increase in website traffic",
+        "300-750% average ROI improvement",
+        "Clear growth path and milestones",
+        "$15-85 cost per qualified lead"
+      ],
+      "deliverables": [
+        "Comprehensive social media audit",
+        "Custom growth strategy roadmap",
+        "A/B testing and optimization",
+        "Detailed analytics and reporting",
+        "Competitor analysis and insights"
+      ],
+      "process": [
+        "Deep-dive audit of current performance",
+        "Strategic planning and goal setting", 
+        "Implementation of growth experiments",
+        "Continuous optimization based on data"
+      ]
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Discover & Strategy",
+      "description": "We audit your current presence and develop a custom strategy aligned with your business goals.",
+      "duration": "Weeks 1-2",
+      "icon": "Search"
+    },
+    {
+      "step": 2,
+      "title": "Plan & Create", 
+      "description": "Our team creates your content calendar and produces high-quality assets for your campaigns.",
+      "duration": "Weeks 3-4",
+      "icon": "PenTool"
+    },
+    {
+      "step": 3,
+      "title": "Launch & Execute",
+      "description": "We implement your strategy across platforms with consistent posting and community engagement.",
+      "duration": "Weeks 5-6", 
+      "icon": "Rocket"
+    },
+    {
+      "step": 4,
+      "title": "Optimize & Scale",
+      "description": "Continuous analysis and optimization to improve results and scale your growth.",
+      "duration": "Ongoing",
+      "icon": "BarChart3"
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Kickstart",
+      "price": 497,
+      "popular": false,
+      "description": "Intro package perfect for businesses getting started (3-month minimum)",
+      "features": [
+        "2 social media platforms",
+        "8 posts per month",
+        "Light community management (1-2 check-ins/week)",
+        "30-min strategy call per month",
+        "Monthly scorecard"
+      ],
+      "notIncluded": [
+        "Video content creation",
+        "Paid advertising management"
+      ]
+    },
+    {
+      "name": "Growth Pro", 
+      "price": 1495,
+      "popular": true,
+      "description": "Our most popular package for growing businesses",
+      "features": [
+        "3-4 social media platforms",
+        "20-30 posts per month", 
+        "10 custom graphics",
+        "5 short-form videos",
+        "Weekly community management",
+        "Monthly strategy sessions",
+        "FREE Website Setup (with 6-month commitment)"
+      ],
+      "badge": "Save $1,250 — Free Website Setup with 6-month Growth Pro commitment",
+      "notIncluded": []
+    },
+    {
+      "name": "Enterprise Scale",
+      "price": 2995,
+      "popular": false,
+      "description": "Comprehensive solution for established businesses",
+      "features": [
+        "6+ social media platforms",
+        "60+ posts per month",
+        "30+ custom graphics", 
+        "15+ short-form videos",
+        "Bi-weekly strategy sessions",
+        "Dedicated account manager",
+        "Custom reporting dashboard"
+      ],
+      "notIncluded": []
+    }
+  ],
+  "pricingExtras": {
+    "guarantee": "30-Day Happiness Guarantee: Cancel within 30 days for a refund of that month.",
+    "compareFeatures": "Compare Features"
+  },
+  "websiteAddon": {
+    "title": "Website Launchpad",
+    "setupPrice": 1250,
+    "monthlyPrice": 79,
+    "description": "Professional website that converts visitors into leads",
+    "features": [
+      "5 pages (Home, Services, About, Pricing, Contact)",
+      "Mobile-first, SEO optimized",
+      "Analytics and lead capture forms",
+      "Calendar booking integration", 
+      "Launch in 10 business days",
+      "2 revision rounds included"
+    ],
+    "badge": "Save $1,250 — Free Website Setup with 6-month Growth Pro commitment",
+    "optionalAddon": {
+      "title": "Landing Page Funnel Starter",
+      "price": 650,
+      "description": "Lead form + PDF delivery + thank-you page"
+    }
+  },
+  "testimonials": [
+    {
+      "name": "Sarah Johnson",
+      "business": "Johnson's Bakery, Whitby",
+      "image": "https://cdn.abacus.ai/images/09c81ee7-8357-4184-b4d9-bb147b1b77e8.png",
+      "text": "Social Pulse Media transformed our Instagram from 200 followers to over 2,000 in just 6 months. Our daily foot traffic increased by 40% and we're booking more custom cake orders than ever!",
+      "results": "300% follower growth, 40% more foot traffic",
+      "caseStudyLink": "/case-studies/johnsons-bakery"
+    },
+    {
+      "name": "Mike Chen",
+      "business": "Durham Fitness Studio, Ajax", 
+      "image": "https://cdn.abacus.ai/images/e76c3d3d-df6c-4e0c-b2ab-dbe5873b8239.png",
+      "text": "The team's content strategy helped us fill our fitness classes consistently. Their video content gets amazing engagement and we've signed up 50+ new members through social media leads.",
+      "results": "50+ new members, 85% class capacity",
+      "caseStudyLink": "/case-studies/durham-fitness"
+    },
+    {
+      "name": "Lisa Thompson",
+      "business": "Thompson Legal Services, Oshawa",
+      "image": "https://cdn.abacus.ai/images/dcdaaa2e-d20d-4816-bb0d-254e127f88ba.png", 
+      "text": "As a law firm, I wasn't sure social media would work for us. Social Pulse proved me wrong - we now get 15-20 consultation requests per month through our LinkedIn and Facebook presence.",
+      "results": "15-20 consultations/month, 200% ROI",
+      "caseStudyLink": "/case-studies/thompson-legal"
+    }
+  ],
+  "testimonialsDisclaimer": "Results vary by industry and starting point.",
+  "leadMagnet": {
+    "title": "7 Post Ideas That Convert This Week",
+    "subtitle": "Get our proven content templates that have generated over 10,000 leads for small businesses",
+    "description": "Download our free guide with ready-to-use post ideas, templates, and hashtag suggestions that you can implement immediately.",
+    "formFields": ["Full Name", "Email", "Business (optional)"],
+    "disclaimer": "We'll email the PDF and a 1-page strategy checklist.",
+    "redirectUrl": "/thank-you",
+    "features": [
+      "7 high-converting post templates",
+      "30+ hashtag suggestions for each industry",
+      "Best practices for timing and engagement",
+      "Real examples from successful campaigns"
+    ],
+    "image": "https://cdn.abacus.ai/images/31715d63-00e6-4701-b587-9d4a2811802a.png"
+  },
+  "caseStudies": [
+    {
+      "id": "johnsons-bakery", 
+      "title": "How Johnson's Bakery Increased Foot Traffic by 40%",
+      "client": "Johnson's Bakery",
+      "industry": "Food & Beverage",
+      "location": "Whitby, ON",
+      "duration": "6 months",
+      "image": "https://cdn.abacus.ai/images/c39302ad-a4e2-472c-aff1-9fb21675245f.png",
+      "challenge": "Local bakery with minimal online presence, struggling to compete with chain stores and reach younger customers.",
+      "solution": "Developed Instagram-first strategy with daily food photography, behind-the-scenes content, and customer spotlights.",
+      "results": [
+        "300% follower growth (200 to 2,000+ followers)",
+        "40% increase in daily foot traffic", 
+        "25% boost in custom cake orders",
+        "Featured in 3 local food blogs"
+      ],
+      "metrics": {
+        "followers": { "before": 200, "after": 2100 },
+        "engagement": { "before": 2.1, "after": 6.8 },
+        "leads": { "before": 5, "after": 35 }
+      }
+    },
+    {
+      "id": "durham-fitness",
+      "title": "Durham Fitness Studio Fills Classes Through Social Video",
+      "client": "Durham Fitness Studio", 
+      "industry": "Health & Wellness",
+      "location": "Ajax, ON",
+      "duration": "4 months",
+      "image": "https://cdn.abacus.ai/images/2846752b-4d0e-4fe5-9088-da456e6d4237.png",
+      "challenge": "New fitness studio struggling to attract members and fill group classes consistently.",
+      "solution": "Created engaging workout videos, client transformation stories, and class preview content across Instagram and TikTok.",
+      "results": [
+        "50+ new members signed up",
+        "85% average class capacity",
+        "150% increase in social engagement",
+        "Partner with 2 local wellness brands"
+      ],
+      "metrics": {
+        "members": { "before": 45, "after": 95 },
+        "classCapacity": { "before": 35, "after": 85 },
+        "socialTraffic": { "before": 12, "after": 58 }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "How quickly will I see results from social media marketing?",
+      "answer": "Most clients see initial engagement improvements within 2-4 weeks. Significant follower growth and lead generation typically occurs within 60-90 days of consistent strategy implementation."
+    },
+    {
+      "question": "Which social media platforms should my business be on?",
+      "answer": "It depends on your target audience and business type. We typically recommend starting with 2-3 platforms where your ideal customers are most active, then expanding based on results."
+    },
+    {
+      "question": "Do you work with businesses outside of the GTA/Durham region?", 
+      "answer": "While we're based in Ajax and specialize in the local market, we do work with select clients across Ontario. Our local expertise helps businesses understand the Canadian market better."
+    },
+    {
+      "question": "What's included in your monthly reporting?",
+      "answer": "Our reports include follower growth, engagement rates, reach and impressions, website traffic from social media, lead generation metrics, and recommendations for the following month."
+    },
+    {
+      "question": "Can I cancel my social media management service anytime?",
+      "answer": "Yes, all our packages are month-to-month with no long-term contracts. We require 30 days written notice for cancellation."
+    }
+  ],
+  "aboutUs": {
+    "mission": "To help small businesses in the GTA and Durham region build authentic connections with their audience through strategic social media marketing that drives real business results.",
+    "values": [
+      {
+        "title": "Results-Driven",
+        "description": "Every strategy we create is focused on measurable business outcomes, not just vanity metrics."
+      },
+      {
+        "title": "Local Expertise", 
+        "description": "We understand the unique needs and preferences of Canadian consumers and local business challenges."
+      },
+      {
+        "title": "Authentic Growth",
+        "description": "We build genuine engagement and followers who actually convert into customers, not fake followers."
+      }
+    ],
+    "stats": [
+      { "number": "15+", "label": "Local Businesses Served" },
+      { "number": "300%", "label": "Average ROI Increase" },
+      { "number": "45%", "label": "Average Follower Growth" },
+      { "number": "98%", "label": "Client Satisfaction Rate" }
+    ]
+  }
+}

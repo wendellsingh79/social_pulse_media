@@ -1,0 +1,52 @@
+
+generator client {
+    provider = "prisma-client-js"
+    binaryTargets = ["native", "linux-musl-arm64-openssl-3.0.x"]
+    output = "/home/ubuntu/social_pulse_media/app/node_modules/.prisma/client"
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model ContactSubmission {
+  id          String   @id @default(cuid())
+  name        String
+  email       String
+  business    String?
+  phone       String?
+  goals       String?
+  message     String?
+  formType    String   @default("contact") // contact, leadmagnet, consultation
+  status      String   @default("new") // new, contacted, converted, closed
+  source      String?  // page source where form was submitted
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("contact_submissions")
+}
+
+model NewsletterSubscription {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  source    String?  // leadmagnet, footer, etc
+  status    String   @default("active") // active, unsubscribed
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("newsletter_subscriptions")
+}
+
+model Analytics {
+  id          String   @id @default(cuid())
+  eventType   String   // cta_click, form_submit, page_view, etc
+  eventData   String?  // JSON string with additional data
+  page        String?
+  userAgent   String?
+  ip          String?
+  createdAt   DateTime @default(now())
+
+  @@map("analytics_events")
+}

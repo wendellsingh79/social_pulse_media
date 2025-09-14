@@ -1,0 +1,720 @@
+{
+  "services": {
+    "socialMediaManagement": {
+      "title": "Social Media Management",
+      "description": "Comprehensive daily management of your social media presence across all major platforms. We handle everything from content scheduling to community engagement, ensuring your brand maintains a consistent and professional online presence.",
+      "keyFeatures": [
+        "Daily content posting and scheduling across 2-6 platforms",
+        "Community management and real-time engagement",
+        "Brand monitoring and reputation management",
+        "Social listening and competitor analysis",
+        "Monthly analytics reporting with actionable insights",
+        "Content calendar development and approval process",
+        "Hashtag research and optimization",
+        "Crisis management and response protocols"
+      ],
+      "platforms": [
+        "Facebook",
+        "Instagram",
+        "LinkedIn",
+        "Twitter/X",
+        "TikTok",
+        "YouTube",
+        "Pinterest"
+      ],
+      "deliverables": [
+        "15-30 posts per month per platform",
+        "Daily comment and message responses",
+        "Weekly performance reports",
+        "Monthly strategy review meetings",
+        "Content calendar with 2-week advance notice",
+        "Branded visual templates and guidelines"
+      ],
+      "idealFor": [
+        "Small to medium businesses looking for consistent online presence",
+        "Companies wanting to free up internal resources",
+        "Brands needing professional community management",
+        "Businesses requiring 24/7 social media monitoring"
+      ]
+    },
+    "contentCreation": {
+      "title": "Content Creation & Production",
+      "description": "Professional content creation services that bring your brand to life through engaging visuals, compelling copy, and strategic storytelling. Our team creates scroll-stopping content that drives engagement and conversions.",
+      "keyFeatures": [
+        "Custom graphic design and visual content",
+        "Professional photography and videography",
+        "Copywriting and caption development",
+        "Video editing and motion graphics",
+        "User-generated content campaigns",
+        "Influencer collaboration content",
+        "Brand storytelling and narrative development",
+        "Content repurposing across platforms"
+      ],
+      "contentTypes": [
+        "Static posts and carousel graphics",
+        "Short-form videos (Reels, TikToks, Shorts)",
+        "Long-form video content",
+        "Stories and ephemeral content",
+        "Live streaming content",
+        "Infographics and data visualizations",
+        "Blog posts and articles",
+        "Podcast content and audiograms"
+      ],
+      "deliverables": [
+        "20-50 custom graphics per month",
+        "5-15 video assets per month",
+        "Professional photo shoots (quarterly)",
+        "Brand-consistent templates and assets",
+        "Content style guide and brand guidelines",
+        "Rights-cleared music and sound effects library"
+      ],
+      "idealFor": [
+        "Businesses needing high-quality visual content",
+        "Brands launching new products or services",
+        "Companies in visual industries (fashion, food, lifestyle)",
+        "Organizations wanting to establish thought leadership"
+      ]
+    },
+    "strategyAndGrowth": {
+      "title": "Strategy & Growth Optimization",
+      "description": "Data-driven social media strategy development focused on accelerating follower growth, increasing engagement, and driving measurable business results. We combine market research, competitor analysis, and performance optimization to maximize your ROI.",
+      "keyFeatures": [
+        "Comprehensive social media audit and analysis",
+        "Target audience research and persona development",
+        "Competitor analysis and market positioning",
+        "Growth hacking and viral content strategies",
+        "Paid social media advertising campaigns",
+        "Influencer partnership management",
+        "Conversion rate optimization",
+        "Cross-platform integration and synergy"
+      ],
+      "strategicAreas": [
+        "Brand awareness and reach expansion",
+        "Lead generation and conversion funnels",
+        "Customer retention and loyalty programs",
+        "Crisis management and reputation recovery",
+        "Product launch and promotional campaigns",
+        "Community building and engagement",
+        "Thought leadership positioning",
+        "E-commerce and sales integration"
+      ],
+      "deliverables": [
+        "90-day strategic roadmap with milestones",
+        "Monthly performance optimization reports",
+        "Quarterly strategy review and adjustments",
+        "A/B testing results and recommendations",
+        "Competitor benchmark reports",
+        "ROI and conversion tracking dashboard",
+        "Growth projection and goal setting",
+        "Executive summary presentations"
+      ],
+      "idealFor": [
+        "Established businesses ready to scale",
+        "Companies with specific growth targets",
+        "Brands in competitive markets",
+        "Organizations needing comprehensive digital strategy"
+      ]
+    }
+  },
+  "pricingTiers": {
+    "starter": {
+      "name": "Social Starter",
+      "monthlyPrice": 795,
+      "currency": "CAD",
+      "description": "Perfect for small businesses and startups looking to establish their social media presence with professional management and consistent posting.",
+      "features": [
+        "2 social media platforms",
+        "15 posts per month",
+        "Basic graphic design",
+        "Community management (business hours)",
+        "Monthly analytics report",
+        "Content calendar approval",
+        "Email support"
+      ],
+      "platforms": ["Facebook", "Instagram"],
+      "adSpendIncluded": false,
+      "setupFee": 299,
+      "minimumCommitment": "3 months",
+      "idealFor": "Small businesses, startups, local service providers"
+    },
+    "growth": {
+      "name": "Growth Pro",
+      "monthlyPrice": 1495,
+      "currency": "CAD", 
+      "description": "Comprehensive social media management with enhanced content creation and strategic growth focus for growing businesses.",
+      "features": [
+        "4 social media platforms",
+        "25 posts per month",
+        "Custom graphic design and templates",
+        "Video content creation (4 videos/month)",
+        "Daily community management",
+        "Weekly performance reports",
+        "Hashtag research and optimization",
+        "Basic paid advertising setup",
+        "Priority email and phone support"
+      ],
+      "platforms": ["Facebook", "Instagram", "LinkedIn", "Twitter/X"],
+      "adSpendIncluded": "Up to $500 CAD included",
+      "setupFee": 199,
+      "minimumCommitment": "6 months",
+      "idealFor": "Growing businesses, professional services, B2B companies"
+    },
+    "enterprise": {
+      "name": "Enterprise Scale", 
+      "monthlyPrice": 2995,
+      "currency": "CAD",
+      "description": "Full-service social media management with advanced strategy, premium content creation, and dedicated account management for established businesses.",
+      "features": [
+        "6+ social media platforms",
+        "40+ posts per month", 
+        "Professional photography and videography",
+        "Advanced video production (8 videos/month)",
+        "24/7 community management",
+        "Real-time performance monitoring",
+        "Comprehensive paid advertising management",
+        "Influencer partnership coordination",
+        "Monthly strategy sessions",
+        "Dedicated account manager",
+        "Priority support with 2-hour response"
+      ],
+      "platforms": ["Facebook", "Instagram", "LinkedIn", "Twitter/X", "TikTok", "YouTube"],
+      "adSpendIncluded": "Up to $1,500 CAD included",
+      "setupFee": 0,
+      "minimumCommitment": "12 months",
+      "idealFor": "Large businesses, e-commerce, established brands"
+    },
+    "custom": {
+      "name": "Custom Solutions",
+      "monthlyPrice": "Starting at 4500",
+      "currency": "CAD",
+      "description": "Tailored social media solutions for unique business needs, including multi-location management, complex campaigns, and specialized industry requirements.",
+      "features": [
+        "Unlimited platforms and posting",
+        "Custom content production",
+        "Advanced analytics and reporting",
+        "Multi-location social media management",
+        "White-label solutions available",
+        "Custom integrations and APIs",
+        "Dedicated team of specialists",
+        "Executive reporting and presentations"
+      ],
+      "platforms": "All major platforms + emerging channels",
+      "adSpendIncluded": "Custom budget allocation",
+      "setupFee": "Included",
+      "minimumCommitment": "12 months",
+      "idealFor": "Enterprise clients, franchise networks, agencies"
+    }
+  },
+  "clientOutcomes": {
+    "growthMetrics": {
+      "followerGrowth": {
+        "metric": "Average follower growth",
+        "range": "15-45% per quarter",
+        "description": "Organic follower growth across all managed platforms through strategic content and engagement optimization"
+      },
+      "engagementRate": {
+        "metric": "Engagement rate improvement", 
+        "range": "25-75% increase",
+        "description": "Higher likes, comments, shares, and saves through compelling content and community management"
+      },
+      "reachExpansion": {
+        "metric": "Monthly reach growth",
+        "range": "30-80% increase",
+        "description": "Expanded content reach through optimized posting times, hashtags, and cross-platform strategies"
+      },
+      "brandMentions": {
+        "metric": "Brand mention increase",
+        "range": "40-120% growth", 
+        "description": "Increased organic brand mentions and user-generated content through community building"
+      }
+    },
+    "businessImpact": {
+      "leadGeneration": {
+        "metric": "Social media leads",
+        "range": "20-60 leads per month",
+        "description": "Qualified leads generated through social media campaigns, content marketing, and engagement strategies"
+      },
+      "websiteTraffic": {
+        "metric": "Social referral traffic",
+        "range": "35-150% increase",
+        "description": "Increased website visits from social media platforms through strategic link placement and compelling CTAs"
+      },
+      "conversionRate": {
+        "metric": "Social conversion rate",
+        "range": "2.5-8.5%",
+        "description": "Percentage of social media visitors who complete desired actions (purchases, sign-ups, downloads)"
+      },
+      "customerAcquisition": {
+        "metric": "Customer acquisition cost",
+        "range": "25-50% reduction",
+        "description": "Lower cost per customer acquired through optimized social media advertising and organic reach"
+      }
+    },
+    "roi": {
+      "averageROI": {
+        "metric": "Return on investment",
+        "range": "300-750%",
+        "description": "Average ROI achieved within 6-12 months of campaign implementation across all client accounts"
+      },
+      "revenueAttribution": {
+        "metric": "Revenue from social media",
+        "range": "$5,000-$50,000+ monthly",
+        "description": "Direct revenue attribution to social media efforts through tracking and analytics"
+      },
+      "costPerLead": {
+        "metric": "Cost per qualified lead",
+        "range": "$15-$85 CAD",
+        "description": "Average cost to generate a qualified lead through paid and organic social media efforts"
+      }
+    },
+    "industryBenchmarks": {
+      "responseTime": {
+        "metric": "Customer response time",
+        "benchmark": "Under 2 hours",
+        "description": "Average response time to customer inquiries and comments across all platforms"
+      },
+      "contentPerformance": {
+        "metric": "Content engagement rate",
+        "benchmark": "Above industry average by 40%",
+        "description": "Consistent outperformance of industry engagement benchmarks through strategic content creation"
+      },
+      "brandSentiment": {
+        "metric": "Positive sentiment score",
+        "benchmark": "85-95%",
+        "description": "Percentage of positive brand mentions and customer feedback across social platforms"
+      }
+    }
+  },
+  "testimonialTemplates": {
+    "serviceSpecific": {
+      "socialMediaManagement": [
+        {
+          "template": "Since partnering with [Agency Name], our social media presence has been completely transformed. Our engagement rates increased by [X]% in just [timeframe], and we're finally seeing consistent growth across all platforms. The team's daily management and community engagement has freed up so much of our time to focus on running our business.",
+          "placeholders": ["Agency Name", "X", "timeframe"],
+          "context": "Small business owner highlighting management benefits"
+        },
+        {
+          "template": "The difference in our social media performance has been night and day. [Agency Name] doesn't just post content – they've built a real community around our brand. Our follower count grew by [X]% and more importantly, we're getting [Y] qualified leads per month from social media now.",
+          "placeholders": ["Agency Name", "X", "Y"],
+          "context": "Business focusing on lead generation results"
+        }
+      ],
+      "contentCreation": [
+        {
+          "template": "The creative content [Agency Name] produces for us is absolutely outstanding. Every post looks professional and on-brand, and our audience engagement has skyrocketed since we started working with them. The video content they create gets [X]x more views than anything we did in-house.",
+          "placeholders": ["Agency Name", "X"],
+          "context": "Client praising content quality and performance"
+        },
+        {
+          "template": "We were struggling to create consistent, high-quality content until we found [Agency Name]. Their creative team understands our brand perfectly and produces content that actually converts. Our social media-driven sales have increased by [X]% since launching their content strategy.",
+          "placeholders": ["Agency Name", "X"],
+          "context": "E-commerce client highlighting conversion impact"
+        }
+      ],
+      "strategyAndGrowth": [
+        {
+          "template": "Working with [Agency Name] has been a game-changer for our business growth. Their strategic approach helped us identify and target the right audience, resulting in a [X]% increase in qualified leads and [Y]% growth in revenue attributed to social media within [timeframe].",
+          "placeholders": ["Agency Name", "X", "Y", "timeframe"],
+          "context": "Business owner highlighting strategic growth results"
+        },
+        {
+          "template": "[Agency Name]'s data-driven approach to social media strategy has exceeded our expectations. They helped us optimize our entire funnel, and we've seen our cost per acquisition drop by [X]% while our conversion rates increased by [Y]%. The ROI speaks for itself.",
+          "placeholders": ["Agency Name", "X", "Y"],
+          "context": "Client emphasizing ROI and optimization results"
+        }
+      ]
+    },
+    "industrySpecific": {
+      "retail": [
+        {
+          "template": "As a retail business, visual content is everything for us. [Agency Name] created a social media strategy that showcases our products beautifully and drives real sales. Our online sales from social media increased by [X]% and our in-store foot traffic is up [Y]% thanks to their local targeting.",
+          "placeholders": ["Agency Name", "X", "Y"],
+          "context": "Retail business highlighting sales and foot traffic"
+        }
+      ],
+      "professional_services": [
+        {
+          "template": "[Agency Name] helped us establish thought leadership in our industry through strategic LinkedIn content and engagement. We've seen a [X]% increase in qualified prospects and our average deal size has grown by [Y]% due to the credibility we've built through social media.",
+          "placeholders": ["Agency Name", "X", "Y"],
+          "context": "Professional services firm highlighting authority building"
+        }
+      ],
+      "restaurants": [
+        {
+          "template": "Our restaurant's social media was practically non-existent before [Agency Name]. Now we have a thriving online community and our weekend reservations are consistently booked thanks to their mouth-watering content and local engagement strategy. Revenue is up [X]% year-over-year.",
+          "placeholders": ["Agency Name", "X"],
+          "context": "Restaurant owner highlighting community building and bookings"
+        }
+      ]
+    },
+    "emotionalTones": {
+      "grateful": [
+        {
+          "template": "We can't thank [Agency Name] enough for the incredible transformation of our social media presence. Their expertise, dedication, and genuine care for our success shines through in everything they do. Working with them has been one of the best business decisions we've made.",
+          "placeholders": ["Agency Name"],
+          "context": "Highly satisfied client expressing gratitude"
+        }
+      ],
+      "professional": [
+        {
+          "template": "[Agency Name] delivers exceptional results through their systematic approach to social media marketing. Their team's professionalism, attention to detail, and commitment to measurable outcomes make them an invaluable partner for any business serious about social media success.",
+          "placeholders": ["Agency Name"],
+          "context": "Corporate client emphasizing professionalism and results"
+        }
+      ],
+      "enthusiastic": [
+        {
+          "template": "Absolutely blown away by the results we've achieved with [Agency Name]! Our social media has gone from zero to hero, and the engagement and growth we're seeing is incredible. If you're on the fence about hiring a social media agency, these are your people!",
+          "placeholders": ["Agency Name"],
+          "context": "Excited client encouraging others to work with agency"
+        }
+      ]
+    }
+  },
+  "caseStudyStructures": {
+    "standardTemplate": {
+      "sections": [
+        {
+          "title": "Client Overview",
+          "description": "Brief introduction to the client's business, industry, target audience, and initial challenges",
+          "keyElements": [
+            "Company name and industry",
+            "Business size and target market",
+            "Primary challenges or pain points",
+            "Goals and objectives"
+          ]
+        },
+        {
+          "title": "The Challenge",
+          "description": "Detailed explanation of the specific social media challenges the client was facing",
+          "keyElements": [
+            "Specific problems identified",
+            "Previous attempts or strategies",
+            "Competitive landscape analysis",
+            "Baseline metrics and performance"
+          ]
+        },
+        {
+          "title": "Our Strategy",
+          "description": "Comprehensive overview of the strategic approach and tactics implemented",
+          "keyElements": [
+            "Strategic framework and methodology",
+            "Platform selection and rationale",
+            "Content strategy and themes",
+            "Timeline and implementation phases"
+          ]
+        },
+        {
+          "title": "Implementation",
+          "description": "Step-by-step breakdown of how the strategy was executed",
+          "keyElements": [
+            "Content creation and curation process",
+            "Community management approach",
+            "Paid advertising campaigns",
+            "Tools and technologies used"
+          ]
+        },
+        {
+          "title": "Results",
+          "description": "Quantifiable outcomes and achievements with specific metrics",
+          "keyElements": [
+            "Before and after metrics comparison",
+            "Key performance indicators achieved",
+            "Timeline of results",
+            "ROI and business impact"
+          ]
+        },
+        {
+          "title": "Client Testimonial",
+          "description": "Direct quote from the client about their experience and results",
+          "keyElements": [
+            "Client's perspective on the partnership",
+            "Specific results they're most proud of",
+            "Recommendation for other businesses"
+          ]
+        },
+        {
+          "title": "Key Takeaways",
+          "description": "Strategic insights and lessons learned that can be applied to similar businesses",
+          "keyElements": [
+            "Critical success factors",
+            "Replicable strategies",
+            "Industry-specific insights",
+            "Future recommendations"
+          ]
+        }
+      ]
+    },
+    "industryTemplates": {
+      "ecommerce": {
+        "focusAreas": [
+          "Product showcase and visual merchandising",
+          "User-generated content campaigns",
+          "Seasonal promotions and sales events",
+          "Customer reviews and social proof",
+          "Conversion tracking and attribution"
+        ],
+        "keyMetrics": [
+          "Revenue attributed to social media",
+          "Cost per acquisition (CPA)",
+          "Return on ad spend (ROAS)",
+          "Cart abandonment recovery rate",
+          "Average order value from social traffic"
+        ]
+      },
+      "b2b": {
+        "focusAreas": [
+          "Thought leadership and industry expertise",
+          "Lead generation and nurturing",
+          "Professional networking and partnerships",
+          "Content marketing and educational resources",
+          "Account-based marketing strategies"
+        ],
+        "keyMetrics": [
+          "Qualified lead generation",
+          "Sales pipeline contribution",
+          "Content engagement rates",
+          "LinkedIn connection growth",
+          "Webinar and event registrations"
+        ]
+      },
+      "local_business": {
+        "focusAreas": [
+          "Local community engagement",
+          "Location-based marketing",
+          "Customer reviews and reputation management",
+          "Local event promotion",
+          "Foot traffic and in-store visits"
+        ],
+        "keyMetrics": [
+          "Local reach and impressions",
+          "Store visits and foot traffic",
+          "Online review ratings and volume",
+          "Local search ranking improvements",
+          "Event attendance and participation"
+        ]
+      }
+    },
+    "visualElements": {
+      "beforeAfterComparisons": [
+        "Follower count growth charts",
+        "Engagement rate improvements", 
+        "Website traffic from social media",
+        "Lead generation trends",
+        "Revenue attribution graphs"
+      ],
+      "contentShowcase": [
+        "Before and after content examples",
+        "Top-performing posts and campaigns",
+        "Video content performance metrics",
+        "User-generated content examples",
+        "Brand consistency improvements"
+      ],
+      "processVisualization": [
+        "Strategy development timeline",
+        "Implementation phases diagram",
+        "Content creation workflow",
+        "Campaign performance tracking",
+        "Optimization and iteration cycles"
+      ]
+    }
+  },
+  "processWorkflow": {
+    "step1": {
+      "title": "Discovery & Strategy Development",
+      "duration": "Week 1-2",
+      "description": "Comprehensive analysis of your business, target audience, and competitive landscape to develop a customized social media strategy.",
+      "activities": [
+        {
+          "task": "Business and Brand Analysis",
+          "details": "Deep dive into your business goals, brand identity, unique value propositions, and current market position"
+        },
+        {
+          "task": "Audience Research & Persona Development",
+          "details": "Identify and analyze your target demographics, psychographics, online behavior patterns, and platform preferences"
+        },
+        {
+          "task": "Competitive Analysis",
+          "details": "Comprehensive review of competitors' social media strategies, content performance, and market positioning"
+        },
+        {
+          "task": "Platform Audit & Selection",
+          "details": "Evaluate current social media presence and determine optimal platform mix based on audience and business goals"
+        },
+        {
+          "task": "Goal Setting & KPI Definition",
+          "details": "Establish SMART goals and define key performance indicators for measuring success and ROI"
+        }
+      ],
+      "deliverables": [
+        "Social Media Strategy Document (15-20 pages)",
+        "Target Audience Personas (3-5 detailed profiles)",
+        "Competitive Analysis Report",
+        "Platform Recommendation & Rationale", 
+        "90-Day Action Plan with Milestones",
+        "Content Themes & Messaging Framework"
+      ],
+      "clientInvolvement": [
+        "Strategy presentation and approval meeting",
+        "Stakeholder interviews and input sessions",
+        "Brand guidelines and asset sharing",
+        "Goal setting and expectation alignment"
+      ]
+    },
+    "step2": {
+      "title": "Content Creation & Asset Development", 
+      "duration": "Week 3-4",
+      "description": "Development of high-quality, brand-consistent content assets and establishment of content creation workflows.",
+      "activities": [
+        {
+          "task": "Content Calendar Development",
+          "details": "Create comprehensive monthly content calendars with strategic post scheduling, themes, and campaign integration"
+        },
+        {
+          "task": "Visual Asset Creation",
+          "details": "Design custom graphics, templates, and visual elements that align with brand guidelines and platform requirements"
+        },
+        {
+          "task": "Video Content Production",
+          "details": "Develop video content including promotional videos, testimonials, behind-the-scenes content, and educational materials"
+        },
+        {
+          "task": "Copywriting & Content Development",
+          "details": "Craft compelling captions, headlines, and long-form content that drives engagement and supports business objectives"
+        },
+        {
+          "task": "Content Approval Process Setup",
+          "details": "Establish streamlined approval workflows and communication protocols for efficient content review and publishing"
+        }
+      ],
+      "deliverables": [
+        "30-day content calendar with scheduled posts",
+        "Brand-specific visual templates and design assets",
+        "Library of custom graphics and images (20-30 pieces)",
+        "Video content assets (5-10 videos depending on package)",
+        "Content approval and revision process documentation",
+        "Hashtag research and strategy guide"
+      ],
+      "clientInvolvement": [
+        "Content calendar review and approval",
+        "Asset feedback and revision requests",
+        "Brand guideline clarification and input",
+        "Approval process training and setup"
+      ]
+    },
+    "step3": {
+      "title": "Campaign Launch & Execution",
+      "duration": "Week 5-6",
+      "description": "Strategic launch of social media campaigns with active community management and performance monitoring.",
+      "activities": [
+        {
+          "task": "Platform Setup & Optimization",
+          "details": "Optimize all social media profiles with consistent branding, compelling descriptions, and strategic link placement"
+        },
+        {
+          "task": "Content Publishing & Scheduling",
+          "details": "Begin regular content publishing according to the strategic calendar with optimal timing for maximum reach"
+        },
+        {
+          "task": "Community Management Launch",
+          "details": "Initiate active community engagement including responding to comments, messages, and building relationships"
+        },
+        {
+          "task": "Paid Advertising Campaign Setup",
+          "details": "Launch targeted paid advertising campaigns with audience segmentation, budget allocation, and performance tracking"
+        },
+        {
+          "task": "Performance Monitoring & Initial Optimization",
+          "details": "Monitor campaign performance in real-time and make initial adjustments to improve results and engagement"
+        }
+      ],
+      "deliverables": [
+        "Optimized social media profiles across all platforms",
+        "Active content publishing and engagement",
+        "Launched paid advertising campaigns (if included)",
+        "Community management and customer service protocols",
+        "Initial performance metrics and insights report",
+        "Crisis management and response procedures"
+      ],
+      "clientInvolvement": [
+        "Campaign launch notification and monitoring",
+        "Community management guidelines review",
+        "Real-time feedback and communication",
+        "Emergency contact and escalation procedures"
+      ]
+    },
+    "step4": {
+      "title": "Analysis, Optimization & Growth",
+      "duration": "Ongoing (Monthly Reviews)",
+      "description": "Continuous performance analysis, strategy optimization, and growth acceleration based on data-driven insights.",
+      "activities": [
+        {
+          "task": "Performance Analysis & Reporting",
+          "details": "Comprehensive analysis of all KPIs including reach, engagement, conversions, and ROI with detailed reporting"
+        },
+        {
+          "task": "Strategy Optimization & Refinement",
+          "details": "Data-driven optimization of content strategy, posting schedules, audience targeting, and campaign parameters"
+        },
+        {
+          "task": "A/B Testing & Experimentation",
+          "details": "Systematic testing of content types, posting times, ad creatives, and messaging to improve performance"
+        },
+        {
+          "task": "Competitive Monitoring & Adaptation",
+          "details": "Ongoing competitor analysis and market trend monitoring to maintain competitive advantage and identify opportunities"
+        },
+        {
+          "task": "Growth Strategy Development",
+          "details": "Development and implementation of advanced growth tactics including influencer partnerships, viral campaigns, and new platform expansion"
+        }
+      ],
+      "deliverables": [
+        "Monthly performance reports with actionable insights",
+        "Quarterly strategy review and optimization plans",
+        "A/B testing results and recommendations",
+        "Competitive intelligence updates",
+        "Growth opportunity identification and planning",
+        "ROI analysis and budget optimization recommendations"
+      ],
+      "clientInvolvement": [
+        "Monthly strategy review meetings",
+        "Quarterly business review presentations",
+        "Feedback incorporation and strategy adjustments",
+        "Growth opportunity discussion and approval",
+        "Long-term planning and goal setting sessions"
+      ]
+    },
+    "ongoingSupport": {
+      "title": "Continuous Support & Success Management",
+      "description": "Dedicated ongoing support to ensure sustained growth and adaptation to changing market conditions.",
+      "features": [
+        "Dedicated account manager with direct contact",
+        "Priority support with guaranteed response times",
+        "Monthly strategy consultation calls",
+        "Quarterly business review meetings",
+        "Real-time performance monitoring and alerts",
+        "Crisis management and reputation protection",
+        "Platform updates and algorithm adaptation",
+        "Industry trend analysis and recommendations"
+      ],
+      "communicationSchedule": {
+        "daily": "Performance monitoring and community management",
+        "weekly": "Performance summaries and content approvals",
+        "monthly": "Detailed reporting and strategy review calls",
+        "quarterly": "Comprehensive business review and planning sessions",
+        "adhoc": "Crisis response, urgent consultations, and opportunity discussions"
+      }
+    },
+    "successFactors": [
+      "Clear communication and expectation setting from day one",
+      "Collaborative approach with regular client input and feedback",
+      "Data-driven decision making with transparent reporting",
+      "Agile methodology allowing for quick pivots and optimizations",
+      "Consistent brand voice and messaging across all platforms",
+      "Focus on business outcomes rather than vanity metrics",
+      "Continuous learning and adaptation to platform changes",
+      "Integration with broader marketing and business objectives"
+    ]
+  }
+}
